@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Fabrizio</title>
+    <!-- Vinculamos CSS y JS al html-->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#seccion1">Sección 1</a></li>
+            <li><a href="#seccion2">Sección 2</a></li>
+            <li><a href="#seccion3">Sección 3</a></li>
+        </ul>
+    </nav>
+
+    <!-- Título principal y descripción -->
+    <div class="presentacion">
+        <h1>Hospital Fabrizio</h1>
+        <p>Este es el hospital del parcial de Fabrizio</p>
+    </div>
+</header>
+
+<main>
+    <!-- Botones principales -->
+    <div class="botonera">
+        <button onclick="toggleDarkMode()">Modo Oscuro</button>
+        <button onclick="agregarElemento()">Agregar Elemento</button>
+        <button onclick="validarNumero()">Validar Número</button>
+    </div>
+
+    <!-- Contador dinámico -->
+    <p id="contador" class="contador">Total de elementos: 3</p>
+
+    <!-- Ejemplos de secciones con artículos -->
+    <section id="seccion1">
+        <article>
+            <h1>Elemento 1</h1>
+            <p id="desc-1">Descripción del elemento 1.</p>
+            <button onclick="toggleDescripcion('desc-1')">Mostrar/Ocultar</button>
+        </article>
+    </section>
+
+    <section id="seccion2">
+        <article>
+            <h1>Elemento 2</h1>
+            <p id="desc-2">Descripción del elemento 2.</p>
+            <button onclick="toggleDescripcion('desc-2')">Mostrar/Ocultar</button>
+        </article>
+    </section>
+
+    <section id="seccion3">
+        <article>
+            <h1>Elemento 3</h1>
+            <p id="desc-3">Descripción del elemento 3.</p>
+            <button onclick="toggleDescripcion('desc-3')">Mostrar/Ocultar</button>
+        </article>
+    </section>
+
+    <!-- Aquí se agregarán dinámicamente los nuevos elementos -->
+    <div id="extra"></div>
+</main>
+
+<footer>
+    <p>Hecho por Fabrizio Menendez 0909-20-10024</p>
+</footer>
+</body>
+</html>
