@@ -12,16 +12,16 @@
     <!-- Menú de navegación -->
     <nav>
         <ul>
-            <li><a href="#seccion1">Sección 1</a></li>
-            <li><a href="#seccion2">Sección 2</a></li>
-            <li><a href="#seccion3">Sección 3</a></li>
+            <li><a href="#seccion1">Clinica Dental</a></li>
+            <li><a href="#seccion2">Gastroenterologia</a></li>
+            <li><a href="#seccion3">Pediatra</a></li>
         </ul>
     </nav>
 
     <!-- Título principal y descripción -->
     <div class="presentacion">
-        <h1>Hospital Fabrizio</h1>
-        <p>Este es el hospital del parcial de Fabrizio</p>
+        <h1>Hospital Menendez</h1>
+        <p>Pagina de gestion de pacientes del Hospital Menendez</p>
     </div>
 </header>
 
@@ -29,44 +29,46 @@
     <!-- Botones principales -->
     <div class="botonera">
         <button onclick="toggleDarkMode()">Modo Oscuro</button>
-        <button onclick="agregarElemento()">Agregar Elemento</button>
-        <button onclick="validarNumero()">Validar Número</button>
+        <button onclick="agregarElemento()">Agregar Paciente</button>
+        <button onclick="validarNumero()">Validar posicion del paciente</button>
     </div>
 
     <!-- Contador dinámico -->
     <p id="contador" class="contador">Total de elementos: 3</p>
 
-    <!-- Ejemplos de secciones con artículos -->
-    <section id="seccion1">
+    <!-- Todos los pacientes (iniciales + nuevos) -->
+    <div id="extra">
         <article>
-            <h1>Elemento 1</h1>
-            <p id="desc-1">Descripción del elemento 1.</p>
+            <img src="paciente1.jpg" alt="Paciente 1">
+            <h1>P.N.1 Fernando Carvajal</h1>
+            <p id="desc-1">Paciente no. 1 en clínica dental por tratamiento de endodoncia.</p>
             <button onclick="toggleDescripcion('desc-1')">Mostrar/Ocultar</button>
         </article>
-    </section>
 
-    <section id="seccion2">
         <article>
-            <h1>Elemento 2</h1>
-            <p id="desc-2">Descripción del elemento 2.</p>
+            <img src="paciente2.jpg" alt="Paciente 2">
+            <h1>P.N.2 Sebastian Quinto</h1>
+            <p id="desc-2">El Paciente no.2 se encuentra en clínica Gastroenterología por consumo excesivo de fibra piñalim.</p>
             <button onclick="toggleDescripcion('desc-2')">Mostrar/Ocultar</button>
         </article>
-    </section>
 
-    <section id="seccion3">
         <article>
-            <h1>Elemento 3</h1>
-            <p id="desc-3">Descripción del elemento 3.</p>
+            <img src="paciente3.jpg" alt="Paciente 3">
+            <h1>P.N.3 Eliza Gary</h1>
+            <p id="desc-3">La paciente no.3 Eliza Gary se encuentra en el área de pediatría acompañada por su bebé de 2 meses.</p>
             <button onclick="toggleDescripcion('desc-3')">Mostrar/Ocultar</button>
         </article>
-    </section>
-
-    <!-- Aquí se agregarán dinámicamente los nuevos elementos -->
-    <div id="extra"></div>
+    </div>
 </main>
 
 <footer>
     <p>Hecho por Fabrizio Menendez 0909-20-10024</p>
+    <p>Contáctanos en nuestras redes sociales</p>
+    <ul>
+        <li>Whatsapp</li>
+        <li>Instagram</li>
+        <li>Facebook</li>
+    </ul>
 </footer>
 </body>
 </html>

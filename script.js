@@ -68,9 +68,9 @@ function validarNumero() {
     try {
         let input = prompt("Ingresa un número:");
         if (isNaN(input) || input === "") {
-            throw "El valor no es un número válido."; // Forzamos un error si no es número
+            throw "El Paciente no existe en el hospital."; // Forzamos un error si no es número
         }
-        alert("Ingresaste el número: " + input);
+        alert("El paciente es el numero: " + input);
     } catch (error) {
         alert("Error: " + error);
     }
@@ -79,7 +79,7 @@ function validarNumero() {
 // Contador dinámico: cuenta los artículos y actualiza el texto
 function actualizarContador() {
     let total = document.querySelectorAll("article").length;
-    document.getElementById("contador").textContent = "Total de elementos: " + total;
+    document.getElementById("contador").textContent = "Total de Pacientes: " + total;
 }
 
 // Al cargar la página, inicializamos el contador
